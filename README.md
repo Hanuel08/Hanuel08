@@ -10,32 +10,37 @@
 <a href="https://leetcode.com/u/Hanuel08/"><img src="https://img.shields.io/badge/dynamic/json?style=flat&labelColor=black&color=%23ffa116&label=Solved&query=solvedOverTotal&url=https%3A%2F%2Fleetcode-badge.vercel.app%2Fapi%2Fusers%2FHanuel08&logo=leetcode&logoColor=yellow"/></a>
 </p>
 
-I’m a developer focused on learning by building real projects. 🎶
+**Software Engineering Student**
 
-## About me  🚀
+I'm a software developer passionate about building practical applications, solving problems, and continuously improving my skills. I enjoy exploring different areas of software development, from frontend interfaces to backend architecture and databases.
 
-<img alt="Night Coding" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDlpYXJ0bGkxejRveXd0Z3NoZno5c2s2MnAxZ2c2dWVxNGI0YjV2MyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/Zd8PWjBCHCIAo/giphy.gif" align="right"/>
+## About Me 🚀
 
-- 🎓 Software Engineering student
-- 💻 JavaScript is my main language
-- 🧠 Building projects and learning how full-stack apps work
-- 🌱 Currently learning: React and backend fundamentals
-- 🐧 Linux enthusiast (Arch Linux)
+🎓 Software Engineering student.
 
-- 🔭 I’m currently working on: a full-stack app
-- 👯 I’m looking to collaborate on: beginner-friendly or learning projects
-- 💬 Ask me about: JavaScript, basics of APIs and databases
-- 📫 How to reach me: hanuelwork0405@gmail.com
-- ⚡ Fun fact: I enjoy drawing, reading and training
+💻 JavaScript is my primary programming language.
 
-## Current Focus 🎯
+🌐 Interested in full-stack development and software architecture.
 
-- Building an e-commerce
+🐧 Linux enthusiast (Arch Linux).
+
+🧠 I enjoy learning by building real-world projects.
+
+🎨 Outside programming, I enjoy drawing, reading, and fitness.
+
+## Currently Working On 🎯
+
+- Krono: A Pomodoro application focused on productivity and time management.
+
+- Deepening my knowledge of React and modern frontend development.
+
+- Planning an inventory management system.
 
 ## Featured Projects 📂
 
-- ❤️ Kokoro - Chat with AI model integration using OpenRouter
-- 📃 Contact Form - CRUD application with JSON Server
+🚀 Aidex – My latest project.
+
+❤️ Kokoro – An AI-powered chat application with OpenRouter integration and an interactive Live2D character.
 
 ## Tech Stack 💻
 
@@ -66,12 +71,38 @@ I’m a developer focused on learning by building real projects. 🎶
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+
+## Certifications & Achievements 🏆
+
+- SQL Basic & Intermediate – HackerRank.
+- Full Stack Developer Associate – CertiPlus.
+
 ## Contact 💬
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Hanuel-Martinez)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanuelwork0405@gmail.com)
+<p align="left">
+  <a href="https://www.hanueldev.do/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/hanuel-martinez">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:hanuelwork0405@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
 ## GitHub Stats 📊
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Hanuel08)](https://git.io/streak-stats)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Hanuel08&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.demolab.com?user=Hanuel08&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hanuel08&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <i>Always learning, always building. 🚀</i>
+</p>
 
