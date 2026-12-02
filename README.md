@@ -20,7 +20,7 @@ I'm a software developer passionate about building practical applications, solvi
 
 💻 JavaScript is my primary programming language.
 
-🌐 Interested in full-stack development and software architecture.
+🗿 Interested in full-stack development and software architecture.
 
 🐧 Linux enthusiast (Arch Linux).
 
